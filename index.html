@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10091f">
+  <meta name="description" content="A little universe made with love for Mahi.">
+  <title>For Mahi ✦ Our Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-heart">♥</span> MAHI + RAMANUJ = CUTE LOVE STORY FOREVER <span class="brand-dot">✦</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">♫ <span id="musicLabel">Music</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-glow"></div>
+      <div class="eyebrow"><span class="pulse"></span> A tiny universe, made just for you</div>
+      <p class="script hero-kicker">For my favourite girl</p>
+      <h1>Hey, <span class="gradient-text">MAHI</span><span class="hero-heart">♡</span></h1>
+      <p class="hero-copy">I could send you a simple New Year wish…<br>but you deserve a whole universe.</p>
+      <button class="primary-btn" id="enterBtn">Enter our universe <span>✦</span></button>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+      <div class="floating-word word-one">CUTIE ♡</div><div class="floating-word word-two">my sunshine</div>
+    </section>
+
+    <section class="section welcome reveal" id="welcome">
+      <div class="section-tag">01 / A NEW CHAPTER</div>
+      <p class="script">A new year, a new page…</p>
+      <h2>But my favourite part<br>is still <span class="gradient-text">you.</span></h2>
+      <p class="section-copy">No matter what this year brings, I hope it gives you a thousand reasons to smile. And if it doesn't, I hope I get to be one of them.</p>
+      <div class="year-card">
+        <span class="year-spark">✧</span><span class="year-number">2027</span><span class="year-caption">365 new chances to make memories</span>
+      </div>
+      <p class="tiny-note" id="yearNote">A little wish for the year ahead ✨</p>
+    </section>
+
+    <section class="section story-section reveal" id="story">
+      <div class="section-tag">02 / WHERE IT BEGAN</div>
+      <p class="script">One date. A beautiful beginning.</p>
+      <h2>Our little <span class="gradient-text">story</span></h2>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <article class="timeline-card">
+          <div class="timeline-date">13 AUGUST 2026</div>
+          <div class="timeline-icon">✦</div>
+          <h3>The day our paths crossed</h3>
+          <p>13 August 2026 — the day we met. Maybe it looked like an ordinary date on the calendar, but it became a special page in my story.</p>
+          <span class="timeline-foot">Chapter one · The beginning</span>
+        </article>
+        <article class="timeline-card future-card">
+          <div class="timeline-date">THE DAYS AHEAD</div>
+          <div class="timeline-icon">♡</div>
+          <h3>More memories waiting for us</h3>
+          <p>More laughs, silly moments, little adventures, and memories that we'll look back on with the biggest smiles.</p>
+          <span class="timeline-foot">To be continued…</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section reveal" id="memories">
+      <div class="section-tag">03 / LITTLE MOMENTS, BIG FEELINGS</div>
+      <p class="script">A gallery of us</p>
+      <h2>Our <span class="gradient-text">memories</span></h2>
+      <p class="section-copy">Replace these lovely placeholders with your favourite photos together. Every picture deserves its own little spotlight.</p>
+      <div class="gallery-grid">
+        <button class="photo-card photo-tall" data-photo="assets/photos/photo1.jpg" aria-label="Open memory photo one"><img src="pic1.jpg" alt="Add your first favourite photo" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">♡<small>Add photo 01</small></span><span class="photo-caption">A moment to keep</span></button>
+        <button class="photo-card" data-photo="assets/photos/photo2.jpg" aria-label="Open memory photo two"><img src="pic2.jpg" alt="Add your second favourite photo" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">✦<small>Add photo 02</small></span><span class="photo-caption">That happy feeling</span></button>
+        <button class="photo-card" data-photo="assets/photos/photo3.jpg" aria-label="Open memory photo three"><img src="pic3.jpg" alt="Add your third favourite photo" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">☾<small>Add photo 03</small></span><span class="photo-caption">One for the album</span></button>
+        <button class="photo-card" data-photo="assets/photos/photo4.jpg" aria-label="Open memory photo four"><img src="pic4.jpg" alt="Add your fourth favourite photo" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">♡<small>Add photo 04</small></span><span class="photo-caption">My favourite view</span></button>
+      </div>
+      <p class="tiny-note"></p>
+    </section>
+
+    <section class="section reasons-section reveal" id="reasons">
+      <div class="section-tag">04 / A FEW LITTLE REASONS</div>
+      <p class="script">In case you ever forget…</p>
+      <h2>Why you're <span class="gradient-text">special</span></h2>
+      <p class="section-copy">Tap a card. There are a few reminders waiting for you, CUTIE.</p>
+      <div class="reason-grid">
+        <button class="reason-card"><span>01</span><b>Your smile</b><small>It makes ordinary days brighter.</small></button>
+        <button class="reason-card"><span>02</span><b>Your heart</b><small>The kindness in the little things.</small></button>
+        <button class="reason-card"><span>03</span><b>Your cute side</b><small>Even your silly moments are precious.</small></button>
+        <button class="reason-card"><span>04</span><b>Just being you</b><small>No reason needed. You're you. ♡</small></button>
+      </div>
+      <div class="reason-result" id="reasonResult" aria-live="polite">Pick a card, CUTIE ♡</div>
+      <button class="outline-btn" id="randomReason">Give me one more reason ✨</button>
+    </section>
+
+    <section class="section quiz-section reveal" id="quiz">
+      <div class="section-tag">05 / A TINY LOVE QUIZ</div>
+      <p class="script">Let's see what you remember…</p>
+      <h2>Our little <span class="gradient-text">quiz</span></h2>
+      <div class="quiz-box">
+        <div class="quiz-progress"><span id="quizProgress"></span></div>
+        <div class="quiz-count" id="quizCount">QUESTION 1 / 3</div>
+        <h3 id="quizQuestion">When did we meet?</h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+        <button class="primary-btn small-btn" id="nextQuestion" hidden>Next question →</button>
+      </div>
+      <p class="tiny-note">The correct answer to the first question is 13 August 2026 😉</p>
+    </section>
+
+    <section class="section letter-section reveal" id="letter">
+      <div class="section-tag">06 / SOMETHING FROM MY HEART</div>
+      <p class="script">A little note for you</p>
+      <h2>Dear <span class="gradient-text">CUTIE</span>…</h2>
+      <div class="envelope-wrap">
+        <button class="envelope" id="openLetter" aria-label="Open the love letter">
+          <span class="envelope-flap"></span><span class="envelope-heart">♥</span><span class="envelope-label">OPEN ME</span>
+        </button>
+      </div>
+      <div class="letter-paper" id="letterPaper">
+        <div class="letter-inner">
+          <p class="script">My dear Mahi,</p>
+          <p>On 13 August 2026, we met — and I'm really glad that our paths crossed. I don't need a perfect year; I just hope yours is full of happiness, good surprises, and moments that make your heart feel light.</p>
+          <p>Thank you for being the lovely, unique person you are. Keep smiling, keep dreaming, and never forget how special you are.</p>
+          <p>Here's to more laughter, more adventures, and more beautiful memories.</p>
+          <p class="script signoff">With lots of love,<br>Your person ♡</p>
+        </div>
+      </div>
+      <p class="tiny-note"> <code></code></p>
+    </section>
+
+    <section class="section dreams-section reveal" id="dreams">
+      <div class="section-tag">07 / THE BEAUTIFUL MAYBES</div>
+      <p class="script">A little wish list for us</p>
+      <h2>Dreams we can <span class="gradient-text">collect</span></h2>
+      <div class="dream-list">
+        <div class="dream"><span>✈</span><div><b>Somewhere new</b><small>One day, a trip full of photos and laughter.</small></div><em>01</em></div>
+        <div class="dream"><span>☁</span><div><b>Slow, happy days</b><small>Little moments that become favourite memories.</small></div><em>02</em></div>
+        <div class="dream"><span>🌙</span><div><b>Big dreams</b><small>Cheering for each other, every step of the way.</small></div><em>03</em></div>
+      </div>
+    </section>
+
+    <section class="section wish-section reveal" id="wish">
+      <div class="section-tag">08 / MAKE A WISH</div>
+      <p class="script">The universe is listening</p>
+      <h2>Wish upon a <span class="gradient-text">star</span></h2>
+      <p class="section-copy">Think of one beautiful wish for your new year, then send it into the galaxy.</p>
+      <input class="wish-input" id="wishInput" maxlength="100" placeholder="My wish for 2027 is…" aria-label="Your wish">
+      <button class="primary-btn" id="wishBtn">Send my wish ✧</button>
+      <p class="wish-response" id="wishResponse" aria-live="polite"></p>
+    </section>
+
+    <section class="final-section" id="final">
+      <div class="final-glow"></div>
+      <p class="script">And one last thing, Mahi…</p>
+      <h2>My favourite part<br>of every year is <span class="gradient-text">you.</span></h2>
+      <p class="final-copy">Happy New Year, CUTIE!<br>May 2027 be gentle with you, generous with joy, and full of reasons to smile. ♡</p>
+      <button class="primary-btn" id="finalBtn">One more sparkle ✨</button>
+      <div class="final-signature">MADE WITH ♡, JUST FOR MAHI</div>
+    </section>
+  </main>
+
+  <footer>Somewhere in this big universe, you're my favourite little star. ♡</footer>
+
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+    <img id="modalImage" alt="Memory preview">
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
